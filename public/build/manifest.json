@@ -1,0 +1,21 @@
+{
+  "resources/fonts/boxicons.woff": {
+    "file": "assets/boxicons-CEgI8ccS.woff",
+    "src": "resources/fonts/boxicons.woff"
+  },
+  "resources/fonts/boxicons.woff2": {
+    "file": "assets/boxicons-C7pETWQJ.woff2",
+    "src": "resources/fonts/boxicons.woff2"
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-DyI6nl9h.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  },
+  "resources/scss/style.scss": {
+    "file": "assets/style-C-U025-X.css",
+    "src": "resources/scss/style.scss",
+    "isEntry": true
+  }
+}

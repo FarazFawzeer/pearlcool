@@ -1,0 +1,70 @@
+@font-face {
+  font-family: 'boxicons';
+  font-weight: normal;
+  font-style: normal;
+
+  src: url('../fonts/boxicons.woff2') format('woff2'),
+    url('../fonts/boxicons.woff') format('woff');
+  font-display: block;
+}
+
+.bx {
+  font-family: 'boxicons' !important;
+  font-weight: normal;
+  font-style: normal;
+  font-variant: normal;
+  line-height: 1;
+  text-rendering: auto;
+  display: inline-block;
+
+  text-transform: none;
+
+  speak: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.bx-home-alt-2:before { content: "\ef2d"; }
+.bxl-whatsapp:before { content: "\e98a"; }
+.bx-calculator:before { content: "\ea14"; }
+.bx-calendar:before { content: "\ea15"; }
+.bx-check:before { content: "\ea41"; }
+.bx-chevron-down:before { content: "\ea4a"; }
+.bx-chevron-left:before { content: "\ea4d"; }
+.bx-chevron-right:before { content: "\ea50"; }
+.bx-chevron-up:before { content: "\ea57"; }
+.bx-cog:before { content: "\ea6e"; }
+.bx-copy:before { content: "\ea84"; }
+.bx-download:before { content: "\eab9"; }
+.bx-edit-alt:before { content: "\eac0"; }
+.bx-file:before { content: "\ead5"; }
+.bx-file-blank:before { content: "\ead6"; }
+.bx-folder:before { content: "\eadf"; }
+.bx-group:before { content: "\eaff"; }
+.bx-hash:before { content: "\eb05"; }
+.bx-hide:before { content: "\eb0e"; }
+.bx-link-alt:before { content: "\eb3d"; }
+.bx-list-ul:before { content: "\eb44"; }
+.bx-lock-alt:before { content: "\eb4a"; }
+.bx-log-out:before { content: "\eb4f"; }
+.bx-menu:before { content: "\eb5f"; }
+.bx-mobile-alt:before { content: "\eb90"; }
+.bx-note:before { content: "\eba1"; }
+.bx-phone:before { content: "\ebb2"; }
+.bx-plus:before { content: "\ebc0"; }
+.bx-plus-circle:before { content: "\ebc1"; }
+.bx-printer:before { content: "\ebc9"; }
+.bx-purchase-tag-alt:before { content: "\ebcc"; }
+.bx-receipt:before { content: "\ebd5"; }
+.bx-right-arrow-alt:before { content: "\ebe6"; }
+.bx-search:before { content: "\ebf7"; }
+.bx-shield-quarter:before { content: "\ec08"; }
+.bx-show:before { content: "\ec0c"; }
+.bx-store-alt:before { content: "\ec2f"; }
+.bx-time-five:before { content: "\ec46"; }
+.bx-trash:before { content: "\ec50"; }
+.bx-trending-up:before { content: "\ec53"; }
+.bx-user:before { content: "\ec63"; }
+.bxs-bank:before { content: "\ecba"; }
+.bxs-check-circle:before { content: "\ed31"; }
+.bxs-error-circle:before { content: "\eda4"; }

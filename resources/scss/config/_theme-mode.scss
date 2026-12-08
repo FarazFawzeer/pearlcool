@@ -1,0 +1,53 @@
+//
+// _theme-mode.scss — design tokens
+//
+
+:root {
+    --#{$prefix}input-border-color: #dfe4ea;
+
+    // Neutrals
+    --ink: #0f172a;
+    --ink-2: #334155;
+    --muted: #64748b;
+    --faint: #94a3b8;
+    --line: #e6eaf0;
+    --line-soft: #eff2f6;
+    --canvas: #f5f7fa;
+    --surface: #ffffff;
+    --hover: #f7f9fb;
+
+    // Brand
+    --navy: #0b1b3f;
+    --navy-2: #13285a;
+    --primary: #{$primary};
+    --primary-600: #{shade-color($primary, 12%)};
+    --primary-50: #eaf5fb;
+    --primary-100: #d6ecf7;
+    --accent: #38bdf8;
+
+    // Document types
+    --c-invoice: #0a84c1;
+    --c-invoice-50: #eaf5fb;
+    --c-quotation: #6d4fd6;
+    --c-quotation-50: #f1edfc;
+    --c-warranty: #0f9b6c;
+    --c-warranty-50: #e7f6ef;
+
+    // Shape
+    --r-sm: 8px;
+    --r-md: 10px;
+    --r-lg: 14px;
+    --r-xl: 18px;
+    --shadow-xs: 0 1px 2px rgba(15, 23, 42, .04);
+    --shadow-sm: 0 1px 3px rgba(15, 23, 42, .06), 0 1px 2px rgba(15, 23, 42, .03);
+    --shadow-lg: 0 20px 40px -12px rgba(15, 23, 42, .25);
+    --ring: 0 0 0 3px rgba(10, 132, 193, .18);
+    --ease: cubic-bezier(.2, .8, .2, 1);
+
+    // Layout
+    --sidebar-w: 248px;
+    --topbar-h: 64px;
+    --tabbar-h: 62px;
+    --safe-b: env(safe-area-inset-bottom, 0px);
+    --safe-t: env(safe-area-inset-top, 0px);
+}
